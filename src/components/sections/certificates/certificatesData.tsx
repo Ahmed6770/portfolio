@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 import { Landmark } from "lucide-react";
 import { SiMeta } from "react-icons/si";
-import metaCertImg from "@/assets/meta-certificate.png";
+import metaCertImg from "../../../assets/meta-certificate.webp";
+import cs50CerImg from "../../../assets/CS50x-certificate.webp";
 
 export type Certificate = {
   title: string;
@@ -26,9 +27,10 @@ export const certificatesData: Certificate[] = [
     title: "CS50's Introduction to Computer Science",
     issuer: "Harvard University · CS50x",
     issuerIcon: <Landmark size={14} className="text-subtextClass" />,
-    status: "In Progress",
+    status: "Completed",
     description:
       "An introduction to computer science and programming, covering problem-solving, algorithms, data structures, and programming fundamentals.",
+    image: cs50CerImg,
   },
 ];
 
